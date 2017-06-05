@@ -1,5 +1,3 @@
-# PHP Utils
-
 Library with features that increase productivity.
 
 - Requirements
